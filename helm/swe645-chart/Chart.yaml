@@ -1,0 +1,11 @@
+# Chart.yaml
+# Authors: Caroline Kung, Cynthia Kirupakaran
+# Course: SWE645 - Component Based Software Development
+# Purpose: Kubernetes Helm chart metadata for deploying the SWE645 full-stack survey app.
+
+apiVersion: v2
+name: swe645-chart
+description: SWE645 Student Survey Full Stack Application
+type: application
+version: 1.0.0
+appVersion: "1.0.0"

@@ -1,0 +1,15 @@
+# mysql-service.yaml
+# Authors: Caroline Kung, Cynthia Kirupakaran
+# Course: SWE645 - Component Based Software Development
+# Purpose: Kubernetes service for internal cluster access to the MySQL database pod.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+spec:
+  selector:
+    app: mysql
+  ports:
+    - port: {{ .Values.mysql.port }}
+      targetPort: {{ .Values.mysql.port }}

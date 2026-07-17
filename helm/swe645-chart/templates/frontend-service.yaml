@@ -1,0 +1,17 @@
+# frontend-service.yaml
+# Authors: Caroline Kung, Cynthia Kirupakaran
+# Course: SWE645 - Component Based Software Development
+# Purpose: Kubernetes NodePort service to expose React frontend pod externally.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+spec:
+  selector:
+    app: frontend
+  ports:
+    - port: {{ .Values.frontend.port }}
+      targetPort: {{ .Values.frontend.port }}
+      nodePort: {{ .Values.frontend.nodePort }}
+  type: NodePort

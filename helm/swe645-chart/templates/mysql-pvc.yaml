@@ -1,0 +1,15 @@
+# mysql-pvc.yaml
+# Authors: Caroline Kung, Cynthia Kirupakaran
+# Course: SWE645 - Component Based Software Development
+# Purpose: Kubernetes persistent volume claim for storage of MySQL database.
+
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mysql-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

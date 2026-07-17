@@ -1,0 +1,23 @@
+# values.yaml
+# Authors: Caroline Kung, Cynthia Kirupakaran
+# Course: SWE645 - Component Based Software Development
+# Purpose: Default configuration values for the SWE645 Helm chart deployment.
+
+mysql:
+  image: mysql:8.0
+  rootPassword: password
+  database: surveydb
+  port: 3306
+
+backend:
+  image: ckirupak/swe645-backend
+  tag: latest
+  port: 8000
+  replicas: 1
+
+frontend:
+  image: ckirupak/swe645-frontend
+  tag: latest
+  port: 80
+  replicas: 1
+  nodePort: 30081
